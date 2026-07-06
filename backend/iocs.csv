@@ -1,0 +1,7 @@
+ID,Type,Value,Severity,Source
+2,IP,8.8.8.8,High,VirusTotal
+3,IP,8.8.8.8,High,VirusTotal
+4,IP,1.1.1.1,High,VirusTotal
+5,IP,1.1.1.1,High,VirusTotal
+6,IP,8.8.8.8,High,Google
+7,IP,8.8.8.8,High,Google
